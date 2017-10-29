@@ -1,8 +1,8 @@
-Employee Management System
+                             **## # ##           Employee Management System**
 
-Requirements
+**Requirements**
 
-1.	Rank the usability factors based on their importance and relevance to the system.  Write usability requirements for the system.
+**1.	Rank the usability factors based on their importance and relevance to the system.  Write usability requirements for the system.**
 
 Usability Factors:
 
@@ -10,7 +10,7 @@ Usability Factors:
 
 2.	Ease of Learning - as the system must be used by all the staff including cafeteria staff and guards as well that have very little IT experience, Ease of Learning is an important usability factor.
 
-Usability Requirements:
+**Usability Requirements:**
 
 o	80% of the test users shall find the application easy to use and learn. (since this application is used daily and every staff uses it, at least 4/5 users should feel that the application is easy to learn and use. 80% of satisfaction is a good feedback)
 
@@ -20,7 +20,7 @@ o	There must be no more than 2 critical problems in total.
 
 o	Users must not encounter more than 15 medium and minor problems combined in total.
 
-User Tasks:
+**User Tasks:**
 
 1.	You just came to office and your ID card is not working, so you want to manually enter your in time.
 2.	You want to check how many hours you have worked this week and know the hours you have to work next week.
